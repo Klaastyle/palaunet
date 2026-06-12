@@ -11,16 +11,17 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <style>
     :root {
-      --blue: #1594d2;
-      --blue-dark: #0c4a76;
-      --green: #74c043;
-      --green-dark: #4a9b2d;
-      --ink: #12324a;
+      --blue: #21409a;
+      --blue-dark: #102a78;
+      --blue-light: #7f9fd3;
+      --green: #7135a2;
+      --green-dark: #5b238b;
+      --ink: #17264b;
       --muted: #617485;
-      --line: #dceaf2;
-      --soft: #f3f9fc;
+      --line: #dbe3f4;
+      --soft: #f5f7fc;
       --white: #ffffff;
-      --shadow: 0 18px 45px rgba(12, 74, 118, 0.12);
+      --shadow: 0 18px 45px rgba(33, 64, 154, 0.14);
     }
 
     * { box-sizing: border-box; }
@@ -77,27 +78,15 @@
     .logo {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
-      font-family: Montserrat, sans-serif;
-      font-size: 30px;
-      font-weight: 900;
-      color: var(--blue-dark);
-      white-space: nowrap;
+      width: 202px;
+      min-height: 70px;
     }
 
-    .logo-mark {
-      width: 50px;
-      height: 50px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--blue), var(--green));
-      color: var(--white);
-      font-size: 22px;
-      box-shadow: var(--shadow);
+    .logo img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
-
-    .logo span span { color: var(--green); }
 
     .nav-links {
       display: flex;
@@ -117,7 +106,7 @@
       background: var(--green);
       padding: 14px 20px;
       border-radius: 3px;
-      box-shadow: 0 12px 24px rgba(116, 192, 67, 0.26);
+      box-shadow: 0 12px 24px rgba(113, 53, 162, 0.24);
     }
 
     .lang-switch {
@@ -156,7 +145,7 @@
       overflow: hidden;
       color: var(--white);
       background:
-        linear-gradient(90deg, rgba(7, 55, 88, 0.9), rgba(21, 148, 210, 0.55), rgba(21, 148, 210, 0.08)),
+        linear-gradient(90deg, rgba(16, 42, 120, 0.92), rgba(33, 64, 154, 0.62), rgba(127, 159, 211, 0.12)),
         url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1800&q=80") center/cover;
     }
 
@@ -186,7 +175,7 @@
       font-size: 14px;
       font-weight: 800;
       text-transform: uppercase;
-      color: #c9f08e;
+      color: #d9e6ff;
     }
 
     .eyebrow::before {
@@ -207,7 +196,7 @@
       letter-spacing: 0;
     }
 
-    .hero h1 strong { display: block; color: #bdf36d; }
+    .hero h1 strong { display: block; color: #d8c4ee; }
 
     .hero p:not(.eyebrow) {
       max-width: 640px;
@@ -235,8 +224,8 @@
     }
 
     .btn:hover { transform: translateY(-2px); }
-    .btn-primary { background: var(--green); color: var(--white); box-shadow: 0 16px 30px rgba(74, 155, 45, 0.28); }
-    .btn-secondary { background: var(--blue); color: var(--white); box-shadow: 0 16px 30px rgba(21, 148, 210, 0.28); }
+    .btn-primary { background: var(--green); color: var(--white); box-shadow: 0 16px 30px rgba(113, 53, 162, 0.27); }
+    .btn-secondary { background: var(--blue); color: var(--white); box-shadow: 0 16px 30px rgba(33, 64, 154, 0.27); }
     .btn-light { border-color: rgba(255, 255, 255, 0.8); color: var(--white); }
 
     .info-strip {
@@ -334,7 +323,7 @@
       place-items: center;
       margin-bottom: 22px;
       border-radius: 50%;
-      background: #eaf7fd;
+      background: #eef3fb;
       color: var(--blue);
       font-size: 30px;
     }
@@ -402,7 +391,7 @@
       color: var(--white);
       font-family: Montserrat, sans-serif;
       font-weight: 900;
-      box-shadow: 0 18px 35px rgba(74, 155, 45, 0.3);
+      box-shadow: 0 18px 35px rgba(113, 53, 162, 0.28);
     }
 
     .experience-badge strong { display: block; font-size: 46px; line-height: 1; }
@@ -422,7 +411,7 @@
 
     .process {
       background:
-        linear-gradient(rgba(12, 74, 118, 0.92), rgba(12, 74, 118, 0.92)),
+        linear-gradient(rgba(16, 42, 120, 0.92), rgba(16, 42, 120, 0.92)),
         url("https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1800&q=80") center/cover;
       color: var(--white);
     }
@@ -484,7 +473,7 @@
       display: grid;
       place-items: center;
       border-radius: 50%;
-      background: #eff9e9;
+      background: #f1ecf8;
       color: var(--green-dark);
       font-size: 24px;
     }
@@ -541,7 +530,7 @@
 
     .footer {
       margin-top: 94px;
-      background: #082f4f;
+      background: #0d1f5c;
       color: rgba(255, 255, 255, 0.78);
     }
 
@@ -557,7 +546,14 @@
       color: var(--white);
     }
 
-    .footer .logo { color: var(--white); margin-bottom: 18px; }
+    .footer .logo {
+      width: 184px;
+      min-height: 64px;
+      margin-bottom: 18px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--white);
+    }
     .footer ul { padding: 0; margin: 0; list-style: none; }
     .footer li { margin-bottom: 10px; }
     .footer i { color: var(--green); margin-right: 9px; }
@@ -627,8 +623,7 @@
       .container { width: min(100% - 28px, 1180px); }
       .topbar-left { justify-content: center; gap: 10px 16px; }
       .navbar-inner { min-height: 76px; }
-      .logo { font-size: 24px; }
-      .logo-mark { width: 42px; height: 42px; font-size: 18px; }
+      .logo { width: 172px; min-height: 60px; }
       .nav-links { top: 76px; }
       .hero { min-height: 590px; }
       .hero-content { padding: 64px 0 110px; }
@@ -665,8 +660,7 @@
   <header class="navbar">
     <div class="container navbar-inner">
       <a class="logo" href="#">
-        <span class="logo-mark"><i class="fa-solid fa-broom"></i></span>
-        <span>Palau<span>net</span></span>
+        <img src="Palaunet.png" alt="Logo de Palaunet" />
       </a>
       <nav class="nav-links" id="navLinks">
         <a class="active" href="#">Inicio</a>
@@ -901,8 +895,7 @@
     <div class="container footer-main">
       <div>
         <a class="logo" href="#">
-          <span class="logo-mark"><i class="fa-solid fa-broom"></i></span>
-          <span>Palau<span>net</span></span>
+          <img src="Palaunet.png" alt="Logo de Palaunet" />
         </a>
         <p>Servicios integrales de limpieza y mantenimiento para empresas, comunidades y particulares. Profesionalidad, confianza y atención cercana.</p>
       </div>
@@ -1031,7 +1024,8 @@
         "Selector de idioma": "Selector d'idioma",
         "Equipo profesional realizando limpieza": "Equip professional fent neteja",
         "Material profesional de limpieza": "Material professional de neteja",
-        "Productos profesionales de limpieza": "Productes professionals de neteja"
+        "Productos profesionales de limpieza": "Productes professionals de neteja",
+        "Logo de Palaunet": "Logotip de Palaunet"
       },
       es: {},
       en: {
@@ -1124,7 +1118,8 @@
         "Selector de idioma": "Language selector",
         "Equipo profesional realizando limpieza": "Professional team carrying out cleaning",
         "Material profesional de limpieza": "Professional cleaning material",
-        "Productos profesionales de limpieza": "Professional cleaning products"
+        "Productos profesionales de limpieza": "Professional cleaning products",
+        "Logo de Palaunet": "Palaunet logo"
       }
     };
 
