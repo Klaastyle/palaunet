@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palaunet | Servicios integrales de limpieza y mantenimiento</title>
+  <meta name="description" content="Palaunet ofrece servicios profesionales de limpieza y mantenimiento integral para empresas, comunidades, oficinas, locales, parkings y particulares." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --blue: #1594d2;
+      --blue-dark: #0c4a76;
+      --green: #74c043;
+      --green-dark: #4a9b2d;
+      --ink: #12324a;
+      --muted: #617485;
+      --line: #dceaf2;
+      --soft: #f3f9fc;
+      --white: #ffffff;
+      --shadow: 0 18px 45px rgba(12, 74, 118, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Open Sans", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--blue-dark);
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 13px;
+    }
+
+    .topbar-inner,
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .topbar-inner {
+      min-height: 44px;
+      justify-content: center;
+    }
+
+    .topbar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    .topbar-left { justify-content: center; }
+    .topbar i { color: var(--green); margin-right: 7px; }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 8px 28px rgba(12, 74, 118, 0.08);
+    }
+
+    .navbar-inner { min-height: 86px; }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: Montserrat, sans-serif;
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--blue-dark);
+      white-space: nowrap;
+    }
+
+    .logo-mark {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--green));
+      color: var(--white);
+      font-size: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .logo span span { color: var(--green); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-family: Montserrat, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .nav-links a { color: var(--ink); }
+    .nav-links a:hover, .nav-links .active { color: var(--blue); }
+
+    .nav-cta {
+      color: var(--white) !important;
+      background: var(--green);
+      padding: 14px 20px;
+      border-radius: 3px;
+      box-shadow: 0 12px 24px rgba(116, 192, 67, 0.26);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      background: var(--white);
+    }
+
+    .lang-switch button {
+      min-width: 42px;
+      height: 32px;
+      border: 0;
+      border-radius: 2px;
+      background: transparent;
+      color: var(--muted);
+      font-family: Montserrat, sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 670px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(7, 55, 88, 0.9), rgba(21, 148, 210, 0.55), rgba(21, 148, 210, 0.08)),
+        url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1800&q=80") center/cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 90px;
+      background: linear-gradient(175deg, transparent 45%, var(--white) 46%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      padding: 82px 0 130px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      font-family: Montserrat, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #c9f08e;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 38px;
+      height: 3px;
+      background: var(--green);
+    }
+
+    h1, h2, h3, h4, p { margin-top: 0; }
+
+    .hero h1 {
+      margin-bottom: 20px;
+      font-family: Montserrat, sans-serif;
+      font-size: clamp(42px, 7vw, 78px);
+      line-height: 1.02;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .hero h1 strong { display: block; color: #bdf36d; }
+
+    .hero p:not(.eyebrow) {
+      max-width: 640px;
+      margin-bottom: 34px;
+      font-size: 19px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .button-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 14px 24px;
+      border-radius: 3px;
+      font-family: Montserrat, sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+      border: 2px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--green); color: var(--white); box-shadow: 0 16px 30px rgba(74, 155, 45, 0.28); }
+    .btn-secondary { background: var(--blue); color: var(--white); box-shadow: 0 16px 30px rgba(21, 148, 210, 0.28); }
+    .btn-light { border-color: rgba(255, 255, 255, 0.8); color: var(--white); }
+
+    .info-strip {
+      position: relative;
+      z-index: 2;
+      margin-top: -74px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--white);
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      padding: 28px 24px;
+      border-right: 1px solid var(--line);
+    }
+
+    .info-item:last-child { border-right: 0; }
+    .info-item i { color: var(--blue); font-size: 28px; }
+    .info-item strong { display: block; font-family: Montserrat, sans-serif; font-size: 22px; color: var(--blue-dark); line-height: 1.1; }
+    .info-item span { color: var(--muted); font-size: 13px; }
+
+    section { padding: 94px 0; }
+
+    .section-head {
+      max-width: 760px;
+      margin: 0 auto 46px;
+      text-align: center;
+    }
+
+    .section-label {
+      margin-bottom: 8px;
+      font-family: Montserrat, sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--green);
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      margin-bottom: 14px;
+      font-family: Montserrat, sans-serif;
+      font-size: clamp(30px, 4.6vw, 48px);
+      line-height: 1.12;
+      color: var(--blue-dark);
+      letter-spacing: 0;
+    }
+
+    .section-title span { color: var(--blue); }
+    .section-desc { color: var(--muted); font-size: 17px; }
+
+    .services { background: var(--white); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      position: relative;
+      min-height: 330px;
+      padding: 34px 30px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--white);
+      box-shadow: 0 8px 28px rgba(12, 74, 118, 0.07);
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+    }
+
+    .service-card:hover { box-shadow: var(--shadow); }
+
+    .service-icon {
+      width: 70px;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border-radius: 50%;
+      background: #eaf7fd;
+      color: var(--blue);
+      font-size: 30px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 12px;
+      font-family: Montserrat, sans-serif;
+      color: var(--blue-dark);
+      font-size: 21px;
+    }
+
+    .service-card p { color: var(--muted); margin-bottom: 22px; }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: Montserrat, sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--green-dark);
+      text-transform: uppercase;
+    }
+
+    .about {
+      background: var(--soft);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .photo-stack {
+      position: relative;
+      min-height: 520px;
+    }
+
+    .photo-main,
+    .photo-small {
+      position: absolute;
+      overflow: hidden;
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      background: var(--white);
+    }
+
+    .photo-main { inset: 0 70px 70px 0; }
+    .photo-small { right: 0; bottom: 0; width: 58%; border: 12px solid var(--white); }
+    .photo-main img, .photo-small img { width: 100%; height: 100%; object-fit: cover; }
+
+    .experience-badge {
+      position: absolute;
+      left: 28px;
+      bottom: 34px;
+      width: 156px;
+      height: 156px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--green);
+      color: var(--white);
+      font-family: Montserrat, sans-serif;
+      font-weight: 900;
+      box-shadow: 0 18px 35px rgba(74, 155, 45, 0.3);
+    }
+
+    .experience-badge strong { display: block; font-size: 46px; line-height: 1; }
+    .experience-badge span { display: block; font-size: 13px; text-transform: uppercase; }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px 22px;
+      padding: 0;
+      margin: 28px 0 32px;
+      list-style: none;
+    }
+
+    .feature-list li { display: flex; gap: 10px; color: var(--ink); font-weight: 700; }
+    .feature-list i { color: var(--green); margin-top: 5px; }
+
+    .process {
+      background:
+        linear-gradient(rgba(12, 74, 118, 0.92), rgba(12, 74, 118, 0.92)),
+        url("https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1800&q=80") center/cover;
+      color: var(--white);
+    }
+
+    .process .section-title, .process .section-desc { color: var(--white); }
+    .process .section-desc { color: rgba(255, 255, 255, 0.78); }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      counter-reset: step;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 34px 26px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    .step-card::before {
+      counter-increment: step;
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 20px;
+      border-radius: 50%;
+      background: var(--green);
+      font-family: Montserrat, sans-serif;
+      font-weight: 900;
+    }
+
+    .step-card h3 { font-family: Montserrat, sans-serif; font-size: 18px; }
+    .step-card p { color: rgba(255, 255, 255, 0.76); margin-bottom: 0; }
+
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .reason {
+      display: flex;
+      gap: 20px;
+      padding: 28px;
+      border-bottom: 4px solid var(--line);
+      background: var(--white);
+    }
+
+    .reason i {
+      flex: 0 0 54px;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #eff9e9;
+      color: var(--green-dark);
+      font-size: 24px;
+    }
+
+    .reason h3 { margin-bottom: 8px; font-family: Montserrat, sans-serif; color: var(--blue-dark); }
+    .reason p { margin: 0; color: var(--muted); }
+
+    .products {
+      background: var(--soft);
+      overflow: hidden;
+    }
+
+    .product-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 480px;
+      border-radius: 6px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .product-copy { padding: 56px; }
+    .product-copy ul { padding: 0; margin: 26px 0 32px; list-style: none; }
+    .product-copy li { display: flex; gap: 12px; margin-bottom: 10px; font-weight: 700; }
+    .product-copy i { color: var(--green); margin-top: 5px; }
+    .product-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    .cta {
+      padding: 0;
+      background: var(--white);
+    }
+
+    .cta-box {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 34px;
+      padding: 50px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .cta-box h2 {
+      margin-bottom: 8px;
+      font-family: Montserrat, sans-serif;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15;
+    }
+
+    .cta-box p { margin-bottom: 0; color: rgba(255, 255, 255, 0.82); }
+
+    .footer {
+      margin-top: 94px;
+      background: #082f4f;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 52px;
+      padding: 70px 0;
+    }
+
+    .footer h3, .footer h4 {
+      font-family: Montserrat, sans-serif;
+      color: var(--white);
+    }
+
+    .footer .logo { color: var(--white); margin-bottom: 18px; }
+    .footer ul { padding: 0; margin: 0; list-style: none; }
+    .footer li { margin-bottom: 10px; }
+    .footer i { color: var(--green); margin-right: 9px; }
+    .footer a:hover { color: var(--white); }
+
+    .footer-bottom {
+      padding: 20px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.11);
+      font-size: 13px;
+    }
+
+    .footer-bottom .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .mobile-toggle { display: none; }
+
+    @media (max-width: 980px) {
+      .topbar-inner { justify-content: center; text-align: center; }
+      .mobile-toggle {
+        display: inline-grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 0;
+        background: var(--blue);
+        color: var(--white);
+        border-radius: 3px;
+        font-size: 20px;
+      }
+
+      .nav-links {
+        position: absolute;
+        left: 20px;
+        right: 20px;
+        top: 86px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px;
+        border-radius: 6px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 14px; }
+      .lang-switch { margin-top: 8px; align-self: flex-start; }
+
+      .info-grid, .services-grid, .steps-grid, .reasons-grid, .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .split, .product-panel, .cta-box {
+        grid-template-columns: 1fr;
+      }
+
+      .photo-stack { min-height: 430px; }
+      .product-copy { padding: 42px; }
+    }
+
+    @media (max-width: 680px) {
+      .container { width: min(100% - 28px, 1180px); }
+      .topbar-left { justify-content: center; gap: 10px 16px; }
+      .navbar-inner { min-height: 76px; }
+      .logo { font-size: 24px; }
+      .logo-mark { width: 42px; height: 42px; font-size: 18px; }
+      .nav-links { top: 76px; }
+      .hero { min-height: 590px; }
+      .hero-content { padding: 64px 0 110px; }
+      .hero p:not(.eyebrow) { font-size: 16px; }
+      section { padding: 68px 0; }
+      .info-grid, .services-grid, .steps-grid, .reasons-grid, .footer-main, .feature-list {
+        grid-template-columns: 1fr;
+      }
+      .info-strip { margin-top: -42px; }
+      .info-item { border-right: 0; border-bottom: 1px solid var(--line); }
+      .photo-stack { min-height: auto; }
+      .photo-main, .photo-small { position: relative; inset: auto; width: 100%; border: 0; }
+      .photo-main { height: 340px; margin-bottom: 16px; }
+      .photo-small { height: 220px; }
+      .experience-badge { width: 128px; height: 128px; left: 16px; bottom: 238px; }
+      .product-copy, .cta-box { padding: 30px; }
+      .footer { margin-top: 68px; }
+      .footer-bottom .container { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa-solid fa-location-dot"></i> Servicios en Catalunya</span>
+        <span><i class="fa-solid fa-clock"></i> Lunes a viernes: 8:00 - 19:00</span>
+        <span><i class="fa-solid fa-phone"></i> <a href="tel:630162194">630 16 21 94</a></span>
+        <span><i class="fa-solid fa-envelope"></i> <a href="mailto:info@palaunet.cat">info@palaunet.cat</a></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="#">
+        <span class="logo-mark"><i class="fa-solid fa-broom"></i></span>
+        <span>Palau<span>net</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a class="active" href="#">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#empresa">Empresa</a>
+        <a href="#proceso">Método</a>
+        <a href="#productos">Productos</a>
+        <a class="nav-cta" href="#contacto">Contacta con nosotros</a>
+        <div class="lang-switch" aria-label="Selector de idioma">
+          <button type="button" data-lang="ca" class="active" aria-pressed="true">CAT</button>
+          <button type="button" data-lang="es" aria-pressed="false">CAST</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+      <button class="mobile-toggle" type="button" aria-label="Abrir menú" id="menuButton"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Servicios profesionales de limpieza</p>
+        <h1>Espacios limpios, sanos <strong>y bien cuidados</strong></h1>
+        <p>Palaunet ofrece limpieza y mantenimiento integral para oficinas, empresas, comunidades, locales, parkings y particulares, con personal cualificado y soluciones adaptadas a cada centro.</p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="#contacto"><i class="fa-solid fa-paper-plane"></i> Contacta con nosotros</a>
+          <a class="btn btn-light" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="info-strip">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-item">
+            <i class="fa-solid fa-building"></i>
+            <div><strong>250+</strong><span>Clientes satisfechos</span></div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-calendar-check"></i>
+            <div><strong>10+</strong><span>Años de experiencia</span></div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-users"></i>
+            <div><strong>30+</strong><span>Profesionales cualificados</span></div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-shield-heart"></i>
+            <div><strong>RC</strong><span>Seguro de responsabilidad civil</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Qué hacemos</p>
+          <h2 class="section-title">Nuestros <span>servicios de limpieza</span></h2>
+          <p class="section-desc">Trabajamos con planes continuados o servicios puntuales, ajustando horarios, productos, maquinaria y frecuencia a las necesidades reales de cada cliente.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>Oficinas y empresas</h3>
+            <p>Limpieza diaria o periódica de entornos de trabajo para mantener una imagen profesional, ordenada e higiénica.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-people-roof"></i></div>
+            <h3>Comunidades</h3>
+            <p>Mantenimiento de escaleras, ascensores, rellanos, cristales y zonas comunes con supervisión constante.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-industry"></i></div>
+            <h3>Naves industriales</h3>
+            <p>Limpieza de grandes superficies con maquinaria profesional y productos adecuados para cada tipo de pavimento.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-store"></i></div>
+            <h3>Locales comerciales</h3>
+            <p>Servicios para comercios, restaurantes, centros de ocio y espacios de atención al público.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+            <h3>Pisos y casas</h3>
+            <p>Limpieza doméstica continuada o esporádica, con horarios flexibles y un trato cercano.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-square-parking"></i></div>
+            <h3>Parkings</h3>
+            <p>Limpieza especializada de garajes y parkings, incluyendo manchas, polvo, accesos y zonas de paso.</p>
+            <a class="card-link" href="#contacto">Contactar <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="empresa">
+      <div class="container split">
+        <div class="photo-stack">
+          <div class="photo-main">
+            <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=1100&q=80" alt="Equipo profesional realizando limpieza" />
+          </div>
+          <div class="photo-small">
+            <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" alt="Material profesional de limpieza" />
+          </div>
+          <div class="experience-badge"><div><strong>10+</strong><span>años de experiencia</span></div></div>
+        </div>
+        <div>
+          <p class="section-label">Sobre Palaunet</p>
+          <h2 class="section-title">Expertos en limpieza <span>integral</span></h2>
+          <p>Aportamos soluciones de limpieza y mantenimiento para diferentes áreas con un alto nivel de calidad y precios competitivos. Cada servicio se estudia de forma personalizada para definir productos, maquinaria, frecuencia y equipo.</p>
+          <p>La supervisión de los centros, la formación del personal y la investigación en nuevos productos nos ayudan a mantener resultados consistentes y un servicio fiable.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> Supervisión constante</li>
+            <li><i class="fa-solid fa-circle-check"></i> Personal uniformado</li>
+            <li><i class="fa-solid fa-circle-check"></i> Horarios adaptados</li>
+            <li><i class="fa-solid fa-circle-check"></i> Maquinaria profesional</li>
+            <li><i class="fa-solid fa-circle-check"></i> Productos de calidad</li>
+            <li><i class="fa-solid fa-circle-check"></i> Servicio asegurado</li>
+          </ul>
+          <a class="btn btn-secondary" href="#contacto">Contacta con nosotros</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Cómo trabajamos</p>
+          <h2 class="section-title">Un servicio claro desde el primer día</h2>
+          <p class="section-desc">El objetivo es que sepas qué se hará, cuándo se hará y con qué recursos, sin complicaciones innecesarias.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <h3>Escuchamos la necesidad</h3>
+            <p>Revisamos el espacio, la frecuencia, los horarios y los puntos críticos del servicio.</p>
+          </article>
+          <article class="step-card">
+            <h3>Definimos el plan</h3>
+            <p>Proponemos personal, productos, maquinaria y tareas concretas para cada zona.</p>
+          </article>
+          <article class="step-card">
+            <h3>Ejecutamos el servicio</h3>
+            <p>Trabajamos con equipo formado, uniforme de empresa y materiales adecuados.</p>
+          </article>
+          <article class="step-card">
+            <h3>Supervisamos resultados</h3>
+            <p>Hacemos seguimiento para mantener la calidad y ajustar lo que haga falta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasons">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Por qué elegirnos</p>
+          <h2 class="section-title">Calidad, flexibilidad <span>y confianza</span></h2>
+        </div>
+        <div class="reasons-grid">
+          <article class="reason">
+            <i class="fa-solid fa-medal"></i>
+            <div>
+              <h3>Máxima calidad</h3>
+              <p>Materiales industriales, productos adecuados y control periódico del servicio.</p>
+            </div>
+          </article>
+          <article class="reason">
+            <i class="fa-solid fa-tags"></i>
+            <div>
+              <h3>Precios competitivos</h3>
+              <p>Servicios personalizados para ajustar la inversión sin rebajar los estándares.</p>
+            </div>
+          </article>
+          <article class="reason">
+            <i class="fa-solid fa-leaf"></i>
+            <div>
+              <h3>Compromiso ecológico</h3>
+              <p>Productos con bajo impacto ambiental siempre que el tipo de limpieza lo permite.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="productos">
+      <div class="container">
+        <div class="product-panel">
+          <div class="product-copy">
+            <p class="section-label">Productos profesionales</p>
+            <h2 class="section-title">Todo lo necesario para mantener tus espacios limpios</h2>
+            <p>Además de la limpieza integral, Palaunet puede suministrar productos y consumibles para oficinas, comunidades, locales y centros de trabajo.</p>
+            <ul>
+              <li><i class="fa-solid fa-leaf"></i> Ambientadores y desodorizadores</li>
+              <li><i class="fa-solid fa-leaf"></i> Papel higiénico y toallas de manos</li>
+              <li><i class="fa-solid fa-leaf"></i> Productos de desinfección</li>
+              <li><i class="fa-solid fa-leaf"></i> Limpiadores industriales</li>
+              <li><i class="fa-solid fa-leaf"></i> Material y maquinaria especializada</li>
+            </ul>
+            <a class="btn btn-primary" href="#contacto">Contacta con nosotros</a>
+          </div>
+          <div class="product-photo">
+            <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1100&q=80" alt="Productos profesionales de limpieza" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contacto">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>¿Necesitas un servicio de limpieza profesional?</h2>
+            <p>Cuéntanos qué necesitas y prepararemos una propuesta adaptada a tu espacio, horarios y frecuencia.</p>
+          </div>
+          <div class="button-row">
+            <a class="btn btn-primary" href="mailto:info@palaunet.cat"><i class="fa-solid fa-envelope"></i> Contacta con nosotros</a>
+            <a class="btn btn-light" href="tel:630162194"><i class="fa-solid fa-phone"></i> 630 16 21 94</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div>
+        <a class="logo" href="#">
+          <span class="logo-mark"><i class="fa-solid fa-broom"></i></span>
+          <span>Palau<span>net</span></span>
+        </a>
+        <p>Servicios integrales de limpieza y mantenimiento para empresas, comunidades y particulares. Profesionalidad, confianza y atención cercana.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios"><i class="fa-solid fa-check"></i> Oficinas y empresas</a></li>
+          <li><a href="#servicios"><i class="fa-solid fa-check"></i> Comunidades</a></li>
+          <li><a href="#servicios"><i class="fa-solid fa-check"></i> Naves industriales</a></li>
+          <li><a href="#servicios"><i class="fa-solid fa-check"></i> Locales comerciales</a></li>
+          <li><a href="#servicios"><i class="fa-solid fa-check"></i> Pisos, casas y parkings</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:630162194">630 16 21 94</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@palaunet.cat">info@palaunet.cat</a></li>
+          <li><i class="fa-solid fa-globe"></i> <a href="https://www.palaunet.cat">www.palaunet.cat</a></li>
+          <li><i class="fa-solid fa-clock"></i> Lunes a viernes: 8:00 - 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Palaunet. Todos los derechos reservados.</span>
+        <span>Limpieza y servicios profesionales</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+    const langButtons = document.querySelectorAll("[data-lang]");
+    const baseTitle = document.title;
+
+    const translations = {
+      ca: {
+        "Servicios integrales de limpieza y mantenimiento": "Serveis integrals de neteja i manteniment",
+        "Palaunet | Servicios integrales de limpieza y mantenimiento": "Palaunet | Serveis integrals de neteja i manteniment",
+        "Palaunet ofrece servicios profesionales de limpieza y mantenimiento integral para empresas, comunidades, oficinas, locales, parkings y particulares.": "Palaunet ofereix serveis professionals de neteja i manteniment integral per a empreses, comunitats, oficines, locals, pàrquings i particulars.",
+        "Servicios en Catalunya": "Serveis a Catalunya",
+        "Lunes a viernes: 8:00 - 19:00": "Dilluns a divendres: 8:00 - 19:00",
+        "Contacta con nosotros": "Contacta amb nosaltres",
+        "Inicio": "Inici",
+        "Servicios": "Serveis",
+        "Empresa": "Empresa",
+        "Método": "Mètode",
+        "Productos": "Productes",
+        "Servicios profesionales de limpieza": "Serveis professionals de neteja",
+        "Espacios limpios, sanos": "Espais nets, sans",
+        "y bien cuidados": "i ben cuidats",
+        "Palaunet ofrece limpieza y mantenimiento integral para oficinas, empresas, comunidades, locales, parkings y particulares, con personal cualificado y soluciones adaptadas a cada centro.": "Palaunet ofereix neteja i manteniment integral per a oficines, empreses, comunitats, locals, pàrquings i particulars, amb personal qualificat i solucions adaptades a cada centre.",
+        "Ver servicios": "Veure serveis",
+        "Clientes satisfechos": "Clients satisfets",
+        "Años de experiencia": "Anys d'experiència",
+        "Profesionales cualificados": "Professionals qualificats",
+        "Seguro de responsabilidad civil": "Assegurança de responsabilitat civil",
+        "Qué hacemos": "Què fem",
+        "Nuestros": "Els nostres",
+        "servicios de limpieza": "serveis de neteja",
+        "Trabajamos con planes continuados o servicios puntuales, ajustando horarios, productos, maquinaria y frecuencia a las necesidades reales de cada cliente.": "Treballem amb plans continuats o serveis puntuals, ajustant horaris, productes, maquinària i freqüència a les necessitats reals de cada client.",
+        "Oficinas y empresas": "Oficines i empreses",
+        "Limpieza diaria o periódica de entornos de trabajo para mantener una imagen profesional, ordenada e higiénica.": "Neteja diària o periòdica d'entorns de treball per mantenir una imatge professional, ordenada i higiènica.",
+        "Contactar": "Contactar",
+        "Comunidades": "Comunitats",
+        "Mantenimiento de escaleras, ascensores, rellanos, cristales y zonas comunes con supervisión constante.": "Manteniment d'escales, ascensors, replans, vidres i zones comunes amb supervisió constant.",
+        "Naves industriales": "Naus industrials",
+        "Limpieza de grandes superficies con maquinaria profesional y productos adecuados para cada tipo de pavimento.": "Neteja de grans superfícies amb maquinària professional i productes adequats per a cada tipus de paviment.",
+        "Locales comerciales": "Locals comercials",
+        "Servicios para comercios, restaurantes, centros de ocio y espacios de atención al público.": "Serveis per a comerços, restaurants, centres d'oci i espais d'atenció al públic.",
+        "Pisos y casas": "Pisos i cases",
+        "Limpieza doméstica continuada o esporádica, con horarios flexibles y un trato cercano.": "Neteja domèstica continuada o esporàdica, amb horaris flexibles i un tracte proper.",
+        "Parkings": "Pàrquings",
+        "Limpieza especializada de garajes y parkings, incluyendo manchas, polvo, accesos y zonas de paso.": "Neteja especialitzada de garatges i pàrquings, incloent-hi taques, pols, accessos i zones de pas.",
+        "Sobre Palaunet": "Sobre Palaunet",
+        "Expertos en limpieza": "Experts en neteja",
+        "integral": "integral",
+        "Aportamos soluciones de limpieza y mantenimiento para diferentes áreas con un alto nivel de calidad y precios competitivos. Cada servicio se estudia de forma personalizada para definir productos, maquinaria, frecuencia y equipo.": "Aportem solucions de neteja i manteniment per a diferents àrees amb un alt nivell de qualitat i preus competitius. Cada servei s'estudia de forma personalitzada per definir productes, maquinària, freqüència i equip.",
+        "La supervisión de los centros, la formación del personal y la investigación en nuevos productos nos ayudan a mantener resultados consistentes y un servicio fiable.": "La supervisió dels centres, la formació del personal i la investigació en nous productes ens ajuden a mantenir resultats consistents i un servei fiable.",
+        "Supervisión constante": "Supervisió constant",
+        "Personal uniformado": "Personal uniformat",
+        "Horarios adaptados": "Horaris adaptats",
+        "Maquinaria profesional": "Maquinària professional",
+        "Productos de calidad": "Productes de qualitat",
+        "Servicio asegurado": "Servei assegurat",
+        "años de experiencia": "anys d'experiència",
+        "Cómo trabajamos": "Com treballem",
+        "Un servicio claro desde el primer día": "Un servei clar des del primer dia",
+        "El objetivo es que sepas qué se hará, cuándo se hará y con qué recursos, sin complicaciones innecesarias.": "L'objectiu és que sàpigues què es farà, quan es farà i amb quins recursos, sense complicacions innecessàries.",
+        "Escuchamos la necesidad": "Escoltem la necessitat",
+        "Revisamos el espacio, la frecuencia, los horarios y los puntos críticos del servicio.": "Revisem l'espai, la freqüència, els horaris i els punts crítics del servei.",
+        "Definimos el plan": "Definim el pla",
+        "Proponemos personal, productos, maquinaria y tareas concretas para cada zona.": "Proposem personal, productes, maquinària i tasques concretes per a cada zona.",
+        "Ejecutamos el servicio": "Executem el servei",
+        "Trabajamos con equipo formado, uniforme de empresa y materiales adecuados.": "Treballem amb equip format, uniforme d'empresa i materials adequats.",
+        "Supervisamos resultados": "Supervisem resultats",
+        "Hacemos seguimiento para mantener la calidad y ajustar lo que haga falta.": "Fem seguiment per mantenir la qualitat i ajustar el que calgui.",
+        "Por qué elegirnos": "Per què triar-nos",
+        "Calidad, flexibilidad": "Qualitat, flexibilitat",
+        "y confianza": "i confiança",
+        "Máxima calidad": "Màxima qualitat",
+        "Materiales industriales, productos adecuados y control periódico del servicio.": "Materials industrials, productes adequats i control periòdic del servei.",
+        "Precios competitivos": "Preus competitius",
+        "Servicios personalizados para ajustar la inversión sin rebajar los estándares.": "Serveis personalitzats per ajustar la inversió sense rebaixar els estàndards.",
+        "Compromiso ecológico": "Compromís ecològic",
+        "Productos con bajo impacto ambiental siempre que el tipo de limpieza lo permite.": "Productes amb baix impacte ambiental sempre que el tipus de neteja ho permet.",
+        "Productos profesionales": "Productes professionals",
+        "Todo lo necesario para mantener tus espacios limpios": "Tot el necessari per mantenir els teus espais nets",
+        "Además de la limpieza integral, Palaunet puede suministrar productos y consumibles para oficinas, comunidades, locales y centros de trabajo.": "A més de la neteja integral, Palaunet pot subministrar productes i consumibles per a oficines, comunitats, locals i centres de treball.",
+        "Ambientadores y desodorizadores": "Ambientadors i desodoritzadors",
+        "Papel higiénico y toallas de manos": "Paper higiènic i tovalloles de mans",
+        "Productos de desinfección": "Productes de desinfecció",
+        "Limpiadores industriales": "Netejadors industrials",
+        "Material y maquinaria especializada": "Material i maquinària especialitzada",
+        "¿Necesitas un servicio de limpieza profesional?": "Necessites un servei de neteja professional?",
+        "Cuéntanos qué necesitas y prepararemos una propuesta adaptada a tu espacio, horarios y frecuencia.": "Explica'ns què necessites i prepararem una proposta adaptada al teu espai, horaris i freqüència.",
+        "Servicios integrales de limpieza y mantenimiento para empresas, comunidades y particulares. Profesionalidad, confianza y atención cercana.": "Serveis integrals de neteja i manteniment per a empreses, comunitats i particulars. Professionalitat, confiança i atenció propera.",
+        "Pisos, casas y parkings": "Pisos, cases i pàrquings",
+        "Contacto": "Contacte",
+        "© 2026 Palaunet. Todos los derechos reservados.": "© 2026 Palaunet. Tots els drets reservats.",
+        "Limpieza y servicios profesionales": "Neteja i serveis professionals",
+        "Abrir menú": "Obrir menú",
+        "Cerrar menú": "Tancar menú",
+        "Selector de idioma": "Selector d'idioma",
+        "Equipo profesional realizando limpieza": "Equip professional fent neteja",
+        "Material profesional de limpieza": "Material professional de neteja",
+        "Productos profesionales de limpieza": "Productes professionals de neteja"
+      },
+      es: {},
+      en: {
+        "Servicios integrales de limpieza y mantenimiento": "Comprehensive cleaning and maintenance services",
+        "Palaunet | Servicios integrales de limpieza y mantenimiento": "Palaunet | Comprehensive cleaning and maintenance services",
+        "Palaunet ofrece servicios profesionales de limpieza y mantenimiento integral para empresas, comunidades, oficinas, locales, parkings y particulares.": "Palaunet provides professional cleaning and comprehensive maintenance services for companies, communities, offices, premises, car parks and homes.",
+        "Servicios en Catalunya": "Services in Catalonia",
+        "Lunes a viernes: 8:00 - 19:00": "Monday to Friday: 8:00 - 19:00",
+        "Contacta con nosotros": "Contact us",
+        "Inicio": "Home",
+        "Servicios": "Services",
+        "Empresa": "Company",
+        "Método": "Method",
+        "Productos": "Products",
+        "Servicios profesionales de limpieza": "Professional cleaning services",
+        "Espacios limpios, sanos": "Clean, healthy spaces",
+        "y bien cuidados": "and well cared for",
+        "Palaunet ofrece limpieza y mantenimiento integral para oficinas, empresas, comunidades, locales, parkings y particulares, con personal cualificado y soluciones adaptadas a cada centro.": "Palaunet provides comprehensive cleaning and maintenance for offices, companies, residential communities, premises, car parks and homes, with qualified staff and solutions adapted to each site.",
+        "Ver servicios": "View services",
+        "Clientes satisfechos": "Satisfied clients",
+        "Años de experiencia": "Years of experience",
+        "Profesionales cualificados": "Qualified professionals",
+        "Seguro de responsabilidad civil": "Civil liability insurance",
+        "Qué hacemos": "What we do",
+        "Nuestros": "Our",
+        "servicios de limpieza": "cleaning services",
+        "Trabajamos con planes continuados o servicios puntuales, ajustando horarios, productos, maquinaria y frecuencia a las necesidades reales de cada cliente.": "We work with ongoing plans or one-off services, adapting schedules, products, equipment and frequency to each client's real needs.",
+        "Oficinas y empresas": "Offices and businesses",
+        "Limpieza diaria o periódica de entornos de trabajo para mantener una imagen profesional, ordenada e higiénica.": "Daily or periodic cleaning for workplaces, keeping them professional, tidy and hygienic.",
+        "Contactar": "Contact",
+        "Comunidades": "Communities",
+        "Mantenimiento de escaleras, ascensores, rellanos, cristales y zonas comunes con supervisión constante.": "Maintenance of stairs, lifts, landings, glass and common areas with constant supervision.",
+        "Naves industriales": "Industrial buildings",
+        "Limpieza de grandes superficies con maquinaria profesional y productos adecuados para cada tipo de pavimento.": "Cleaning of large surfaces with professional machinery and products suited to each type of flooring.",
+        "Locales comerciales": "Commercial premises",
+        "Servicios para comercios, restaurantes, centros de ocio y espacios de atención al público.": "Services for shops, restaurants, leisure centres and customer-facing spaces.",
+        "Pisos y casas": "Flats and houses",
+        "Limpieza doméstica continuada o esporádica, con horarios flexibles y un trato cercano.": "Regular or occasional home cleaning, with flexible schedules and personal service.",
+        "Parkings": "Car parks",
+        "Limpieza especializada de garajes y parkings, incluyendo manchas, polvo, accesos y zonas de paso.": "Specialised cleaning for garages and car parks, including stains, dust, access points and transit areas.",
+        "Sobre Palaunet": "About Palaunet",
+        "Expertos en limpieza": "Experts in",
+        "integral": "comprehensive cleaning",
+        "Aportamos soluciones de limpieza y mantenimiento para diferentes áreas con un alto nivel de calidad y precios competitivos. Cada servicio se estudia de forma personalizada para definir productos, maquinaria, frecuencia y equipo.": "We provide cleaning and maintenance solutions for different areas with high quality standards and competitive prices. Each service is assessed individually to define products, machinery, frequency and team.",
+        "La supervisión de los centros, la formación del personal y la investigación en nuevos productos nos ayudan a mantener resultados consistentes y un servicio fiable.": "Site supervision, staff training and research into new products help us maintain consistent results and reliable service.",
+        "Supervisión constante": "Constant supervision",
+        "Personal uniformado": "Uniformed staff",
+        "Horarios adaptados": "Adapted schedules",
+        "Maquinaria profesional": "Professional machinery",
+        "Productos de calidad": "Quality products",
+        "Servicio asegurado": "Insured service",
+        "años de experiencia": "years of experience",
+        "Cómo trabajamos": "How we work",
+        "Un servicio claro desde el primer día": "A clear service from day one",
+        "El objetivo es que sepas qué se hará, cuándo se hará y con qué recursos, sin complicaciones innecesarias.": "The goal is for you to know what will be done, when it will be done and with which resources, without unnecessary complications.",
+        "Escuchamos la necesidad": "We listen to your needs",
+        "Revisamos el espacio, la frecuencia, los horarios y los puntos críticos del servicio.": "We review the space, frequency, schedules and critical service points.",
+        "Definimos el plan": "We define the plan",
+        "Proponemos personal, productos, maquinaria y tareas concretas para cada zona.": "We propose staff, products, machinery and specific tasks for each area.",
+        "Ejecutamos el servicio": "We carry out the service",
+        "Trabajamos con equipo formado, uniforme de empresa y materiales adecuados.": "We work with trained teams, company uniforms and suitable materials.",
+        "Supervisamos resultados": "We supervise results",
+        "Hacemos seguimiento para mantener la calidad y ajustar lo que haga falta.": "We follow up to maintain quality and adjust whatever is needed.",
+        "Por qué elegirnos": "Why choose us",
+        "Calidad, flexibilidad": "Quality, flexibility",
+        "y confianza": "and trust",
+        "Máxima calidad": "Top quality",
+        "Materiales industriales, productos adecuados y control periódico del servicio.": "Industrial materials, suitable products and regular service checks.",
+        "Precios competitivos": "Competitive pricing",
+        "Servicios personalizados para ajustar la inversión sin rebajar los estándares.": "Personalised services to adjust investment without lowering standards.",
+        "Compromiso ecológico": "Eco commitment",
+        "Productos con bajo impacto ambiental siempre que el tipo de limpieza lo permite.": "Low-impact products whenever the type of cleaning allows it.",
+        "Productos profesionales": "Professional products",
+        "Todo lo necesario para mantener tus espacios limpios": "Everything needed to keep your spaces clean",
+        "Además de la limpieza integral, Palaunet puede suministrar productos y consumibles para oficinas, comunidades, locales y centros de trabajo.": "In addition to comprehensive cleaning, Palaunet can supply products and consumables for offices, communities, premises and workplaces.",
+        "Ambientadores y desodorizadores": "Air fresheners and deodorisers",
+        "Papel higiénico y toallas de manos": "Toilet paper and hand towels",
+        "Productos de desinfección": "Disinfection products",
+        "Limpiadores industriales": "Industrial cleaners",
+        "Material y maquinaria especializada": "Specialised material and machinery",
+        "¿Necesitas un servicio de limpieza profesional?": "Do you need a professional cleaning service?",
+        "Cuéntanos qué necesitas y prepararemos una propuesta adaptada a tu espacio, horarios y frecuencia.": "Tell us what you need and we will prepare a proposal adapted to your space, schedule and frequency.",
+        "Servicios integrales de limpieza y mantenimiento para empresas, comunidades y particulares. Profesionalidad, confianza y atención cercana.": "Comprehensive cleaning and maintenance services for companies, communities and homes. Professionalism, trust and close attention.",
+        "Pisos, casas y parkings": "Flats, houses and car parks",
+        "Contacto": "Contact",
+        "© 2026 Palaunet. Todos los derechos reservados.": "© 2026 Palaunet. All rights reserved.",
+        "Limpieza y servicios profesionales": "Cleaning and professional services",
+        "Abrir menú": "Open menu",
+        "Cerrar menú": "Close menu",
+        "Selector de idioma": "Language selector",
+        "Equipo profesional realizando limpieza": "Professional team carrying out cleaning",
+        "Material profesional de limpieza": "Professional cleaning material",
+        "Productos profesionales de limpieza": "Professional cleaning products"
+      }
+    };
+
+    const baseTextNodes = [];
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.textContent.trim()) return NodeFilter.FILTER_REJECT;
+        if (node.parentElement.closest("script, style, .logo")) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    while (walker.nextNode()) {
+      baseTextNodes.push({
+        node: walker.currentNode,
+        value: walker.currentNode.textContent.trim()
+      });
+    }
+
+    const baseAttrs = [];
+    document.querySelectorAll("[aria-label], [alt], title, meta[name='description']").forEach((element) => {
+      ["aria-label", "alt", "title", "content"].forEach((attr) => {
+        if (element.hasAttribute(attr)) {
+          baseAttrs.push({ element, attr, value: element.getAttribute(attr) });
+        }
+      });
+    });
+
+    function translateValue(value, lang) {
+      if (lang === "es") return value;
+      return translations[lang][value] || value;
+    }
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.title = translateValue(baseTitle, lang);
+      baseTextNodes.forEach(({ node, value }) => {
+        node.textContent = node.textContent.replace(node.textContent.trim(), translateValue(value, lang));
+      });
+      baseAttrs.forEach(({ element, attr, value }) => {
+        element.setAttribute(attr, translateValue(value, lang));
+      });
+      langButtons.forEach((button) => {
+        const active = button.dataset.lang === lang;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      localStorage.setItem("palaunet-lang", lang);
+    }
+
+    menuButton.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      const open = navLinks.classList.contains("open");
+      const lang = localStorage.getItem("palaunet-lang") || "ca";
+      menuButton.setAttribute("aria-label", translateValue(open ? "Cerrar menú" : "Abrir menú", lang));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    langButtons.forEach((button) => {
+      button.addEventListener("click", () => setLanguage(button.dataset.lang));
+    });
+
+    setLanguage(localStorage.getItem("palaunet-lang") || "ca");
+  </script>
+</body>
+</html>
